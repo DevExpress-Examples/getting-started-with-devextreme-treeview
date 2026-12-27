@@ -22,10 +22,10 @@
     </div>
   </dx-tree-view>
   @if (currentProduct && currentProduct.price) {
-  <div id="product-details">
-    <img [src]="currentProduct.image" [alt]="currentProduct.name" />
-    <div class="name">{{ currentProduct.name }}</div>
-    <div class="price">${{ currentProduct.price }}</div>
-  </div>
+    <div id="product-details">
+      <img [src]="currentProduct.image" [alt]="currentProduct.name" />
+      <div class="name">{{ currentProduct.name }}</div>
+      <div class="price">${{ currentProduct.price }}</div>
+    </div>
   }
 </div>

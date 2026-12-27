@@ -1,16 +1,15 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import notify from 'devextreme/ui/notify';
-import { DxTreeViewTypes } from 'devextreme-angular/ui/tree-view';
+import { DxTreeViewModule } from 'devextreme-angular';
+import type { DxTreeViewTypes } from 'devextreme-angular/ui/tree-view';
 import { Product } from './app.types';
 import { ProductsService } from './products.service';
 
-import { DxTreeViewModule } from 'devextreme-angular/ui/tree-view';
 
 @Component({
     selector: 'app-root',
     imports: [DxTreeViewModule],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
